@@ -1,0 +1,25 @@
+{
+  "row_count": 20,
+  "columns": {
+    "order_id": {
+      "null_count": 0,
+      "distinct": 20
+    },
+    "customer_id": {
+      "null_count": 0,
+      "distinct": 5
+    },
+    "product": {
+      "null_count": 0,
+      "distinct": 3
+    },
+    "qty": {
+      "null_count": 0,
+      "distinct": 5
+    },
+    "price": {
+      "null_count": 0,
+      "distinct": 3
+    }
+  }
+}

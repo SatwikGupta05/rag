@@ -1,0 +1,2 @@
+INFO start validate
+ERROR ValueError: null_rate customer_id=0.200 exceeds 0.05

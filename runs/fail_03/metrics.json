@@ -1,0 +1,29 @@
+{
+  "run_id": "fail_03",
+  "stages": [
+    {
+      "stage": "extract",
+      "status": "success",
+      "row_count": 20,
+      "duration_s": 0.0
+    },
+    {
+      "stage": "validate",
+      "status": "success",
+      "null_rate_customer_id": 0.0,
+      "duration_s": 0.0
+    },
+    {
+      "stage": "transform",
+      "status": "success",
+      "row_count": 20,
+      "duration_s": 0.0
+    },
+    {
+      "stage": "load",
+      "status": "failed",
+      "error": "connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"infra\"\n",
+      "duration_s": 0.011
+    }
+  ]
+}

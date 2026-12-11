@@ -1,0 +1,29 @@
+{
+  "run_id": "good",
+  "stages": [
+    {
+      "stage": "extract",
+      "status": "success",
+      "row_count": 20,
+      "duration_s": 0.0
+    },
+    {
+      "stage": "validate",
+      "status": "success",
+      "null_rate_customer_id": 0.0,
+      "duration_s": 0.0
+    },
+    {
+      "stage": "transform",
+      "status": "success",
+      "row_count": 20,
+      "duration_s": 0.0
+    },
+    {
+      "stage": "load",
+      "status": "success",
+      "row_count": 20,
+      "duration_s": 0.038
+    }
+  ]
+}

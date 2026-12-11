@@ -1,0 +1,25 @@
+{
+  "run_id": "fail_01",
+  "stages": [
+    {
+      "stage": "extract",
+      "status": "success",
+      "row_count": 20,
+      "duration_s": 0.0
+    },
+    {
+      "stage": "validate",
+      "status": "failed",
+      "error": "schema mismatch: missing columns ['price']",
+      "duration_s": 0.0
+    },
+    {
+      "stage": "transform",
+      "status": "skipped"
+    },
+    {
+      "stage": "load",
+      "status": "skipped"
+    }
+  ]
+}

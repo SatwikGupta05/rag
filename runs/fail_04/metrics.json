@@ -1,0 +1,27 @@
+{
+  "run_id": "fail_04",
+  "stages": [
+    {
+      "stage": "extract",
+      "status": "success",
+      "row_count": 20,
+      "duration_s": 0.0
+    },
+    {
+      "stage": "validate",
+      "status": "success",
+      "null_rate_customer_id": 0.0,
+      "duration_s": 0.0
+    },
+    {
+      "stage": "transform",
+      "status": "failed",
+      "error": "transform took 3.0s, limit 2.0s",
+      "duration_s": 3.0
+    },
+    {
+      "stage": "load",
+      "status": "skipped"
+    }
+  ]
+}
